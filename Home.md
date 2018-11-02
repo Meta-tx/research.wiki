@@ -8,6 +8,8 @@ https://github.com/ethereum/EIPs/issues/859
 - Can Ethereum fullnodes be used for a relay service?
 - Assuming 859 solves the collision problem, can we push it foward? actually implement it ourselves? Engineering trade between the time we solve the reseaarch problem vs. implementation of ETH 2.0
 
+----
+
 ## Research problems
 
 **Technical requirements documentation**
